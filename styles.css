@@ -1,0 +1,19 @@
+:root { --teal:#0d9488; --naranja:#ea580c; --oscuro:#0f172a; --claro:#f8fafc; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, sans-serif; background:var(--claro); color:var(--oscuro); }
+header { background:var(--oscuro); color:#fff; padding:1rem 1.25rem; }
+header h1 { margin:0; font-size:1.4rem; }
+header p { margin:.25rem 0 0; color:#94a3b8; font-size:.9rem; }
+main { padding:1rem; max-width:900px; margin:auto; }
+.botones { display:flex; gap:.5rem; flex-wrap:wrap; }
+button { border:0; border-radius:8px; padding:.7rem 1.1rem; font-size:1rem; font-weight:600;
+         background:var(--teal); color:#fff; cursor:pointer; }
+button.secundario { background:var(--naranja); }
+button:active { transform:scale(.98); }
+#coordenadas { font-family: ui-monospace, monospace; background:#fff; padding:.6rem .8rem;
+               border-radius:8px; margin:1rem 0 .4rem; }
+#estado { min-height:1.4em; margin:.2rem 0; font-weight:600; }
+#estado.error { color:#b91c1c; }
+#estado.ok { color:var(--teal); }
+.ayuda { font-size:.85rem; color:#475569; }
+#mapa { height:55vh; min-height:320px; border-radius:12px; margin-top:.5rem; }
